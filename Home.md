@@ -3,25 +3,35 @@
 
 <h1> User </ht> 
 <p>Sign in - Not SSO (Single Sign On)</p>
-<p>Post/auth tokens -----> Tokens</p>
+<p>Post/auth tokens -----> Tokens <br> json Response:</p>
 
 <h1> Ticket </h1> 
-<p>GET /tickets ----> Ticket Response <br> -TTL <br> -ticket[] <br> -qr code </p>
+<p>GET /tickets ----> Ticket Response <br> -TTL <br> -ticket[] <br> -qr code <br> json Response: </p>
 
 <h1>Modifiy QR Code</h1> 
-<p>PATCH /tickets/<id> <br> {"new-qr": true</p>
+<p>PATCH /tickets/<id> <br> {"new-qr": true <br> json Response:</p>
 
 <h1>New Card</h1>
-<p>POST /cards  <br> Card Response <br> might be subject to change</p> 
+<p>POST /cards  <br> Card Response <br> might be subject to change <br> json Response:</p> 
 
 <h1>Delete Card</h1>
-<p>DEL /cards/<card_id> </p>
+<p>DEL /cards/<card_id> <br> json Response: </p>
 
 <h1>Get Cards</h1> 
-<p>GET /cards</p>
+<p>GET /cards <br> json Response:</p>
 
 <h1>Get Card</h1>
-<p>GET /cards/card_id</p> 
+<p>GET /cards/card_id <br> json Response:</p> 
 
 <h1>Top Up</h1>
-<p>POST /topup     (Card_id, amount)</p>
+<p>POST /topups     (Card_id, amount) <br> json Response: </p>
+
+<h1>Get Topup</h1> 
+<p>GET /topups <br> json Response:</p>
+
+<h1>Get Trip History</h1>
+<p>GET /trips <br> json Response:</p>
+
+<h1>Get Announcements</h1>
+<p>GET /announcements <br> json Response:</p>
+
