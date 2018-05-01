@@ -35,3 +35,6 @@
 <h1>Get Announcements</h1>
 <p>GET /announcements <br> json Response:</p>
 
+<h1>Add Push Notifications</h1> 
+<p>POST /notifications <br> json Response </p>
+
