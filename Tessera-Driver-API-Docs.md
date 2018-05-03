@@ -18,3 +18,6 @@
 
 <h1>Get Public Key</h1> 
 <p>GET /keys <br> JSON Response: </p>
+
+<h1>Delete BTTRIPS ID</h1>
+<p>DEL /bttrips/id <br> JSON Response:</p>
