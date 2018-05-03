@@ -1,4 +1,4 @@
-<h1>Tessera API Docs</h1>
+<h1>Tessera User API Docs</h1>
 <h3>These docs are purely for reference for developers, who are needing insight into rest framework responses and requests</h3>
 
 <h1> User </ht> 
