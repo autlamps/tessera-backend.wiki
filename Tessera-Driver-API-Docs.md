@@ -10,7 +10,7 @@
 <h1>Start A Trip</h1>
 <p>POST /trips <br> JSON Response: </p>
 
-<h1>Tag A User On - Independent</h1>
+<h1>Tag A User On - Idempotent</h1>
 <p>POST /bttrips/[]bttrips <br> JSON Response: </p>
 
 <h1>Tag a Ticket</h1>
