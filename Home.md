@@ -11,16 +11,17 @@
 <h1>Modifiy QR Code</h1> 
 <p>PATCH /tickets/<id> <br> {"new-qr": true <br> json Response:</p>
 
-<h1>New Card</h1>
+<h1>Cards</h1>
+<h2>New Card</h2>
 <p>POST /cards  <br> Card Response <br> might be subject to change <br> json Response:</p> 
 
-<h1>Delete Card</h1>
+<h2>Delete Card</h2>
 <p>DEL /cards/<card_id> <br> json Response: </p>
 
-<h1>Get Cards</h1> 
+<h2>Get Cards</h2> 
 <p>GET /cards <br> json Response:</p>
 
-<h1>Get Card</h1>
+<h2>Get Card</h2>
 <p>GET /cards/card_id <br> json Response:</p> 
 
 <h1>Top Up</h1>
